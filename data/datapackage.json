@@ -85,8 +85,8 @@
       "schema": "schemas/news.schema.json",
       "title": "The dated record",
       "description": "Hearings, letters, program events and press items with external sources.",
-      "bytes": 20145,
-      "hash": "sha256:c2ef2214ad9d4183cc520508ee3b526f08461acd91a1be0f970ea4af47d1d903"
+      "bytes": 25310,
+      "hash": "sha256:421e62a8c408218399190d4c7bdef490c0c20198c95507d2ceda91a6992d2c88"
     },
     {
       "name": "glossary",
