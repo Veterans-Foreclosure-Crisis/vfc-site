@@ -1,0 +1,21 @@
+/* Shared VFC editorial identity. One owner for the header and footer. */
+.vfc-top{background:#222222;color:#fff}
+.vfc-top .vfc-masthead{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;background:#222222;border:0;padding-block:1.4rem}
+.vfc-top .vfc-masthead,.vfc-top .vfc-navbar,.vfc-subnav{padding-inline:max(var(--sp-4),calc((100% - var(--vfc-frame))/2 + var(--sp-4)))}
+.vfc-top .vfc-masthead__id{min-width:0}
+.vfc-top .vfc-masthead__name{font:700 clamp(1.75rem,3.6vw,3.25rem)/1.05 Newsreader,Georgia,serif;letter-spacing:-.015em;text-transform:none;margin:0;color:#fff}
+.vfc-top .vfc-masthead__name a{color:inherit;text-decoration:none}
+.vfc-top .vfc-masthead__meta{font:400 .8rem/1.4 'IBM Plex Sans',Arial,sans-serif;color:#e0e0de;margin:.4rem 0 0}
+.vfc-top .vfc-masthead__help{display:inline-flex;align-items:center;gap:.65rem;min-height:44px;background:#b8202e;color:#fff;padding:.65rem 1rem;font:600 .95rem/1.3 'IBM Plex Sans',Arial,sans-serif;text-decoration:none;border:1px solid #b8202e}
+.vfc-top .vfc-masthead__help:hover{background:#94182a}
+.vfc-top .vfc-navline{background:#222222;border-top:1px solid #525252;border-bottom:4px solid #b8202e}
+.vfc-top .vfc-navbar{display:flex;align-items:center;gap:1rem}
+.vfc-top .vfc-nav{display:flex;flex:1;min-width:0;flex-wrap:wrap;gap:0 1.35rem;margin:0;padding:0}
+.vfc-top .vfc-nav__item,.vfc-top .vfc-nav__search{color:#fff;font:500 .9rem/1.35 'IBM Plex Sans',Arial,sans-serif;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:.4rem;padding:.4rem 0;border-bottom:3px solid transparent;white-space:nowrap}
+.vfc-top .vfc-nav__item:hover,.vfc-top .vfc-nav__item[aria-current],.vfc-top .vfc-nav__search[aria-current]{color:#fff;border-bottom-color:#ef9ba3}
+.vfc-top .vfc-nav__item[aria-current]{font-weight:700}
+.vfc-top a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.vfc-top .vfc-nav__search{min-width:44px;justify-content:center}
+.vfc-top .vfc-nav__search svg{width:20px;height:20px;flex:none}
+@media(max-width:768px){.vfc-top .vfc-masthead{padding-block:1rem;gap:.7rem}.vfc-top .vfc-nav{gap:0 1rem}.vfc-top .vfc-nav__search span{display:none}.vfc-top .vfc-nav__item{font-size:.83rem}.vfc-top .vfc-navbar{align-items:flex-start}}
+@media print{.vfc-top,.vfc-top .vfc-masthead,.vfc-top .vfc-navline{background:white;color:#222}.vfc-top .vfc-masthead__name,.vfc-top .vfc-masthead__meta,.vfc-top .vfc-nav__item{color:#222}.vfc-top .vfc-masthead__help{display:none}}

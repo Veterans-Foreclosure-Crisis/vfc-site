@@ -409,6 +409,12 @@
 .vfc-chip--source   { background: transparent; color: var(--red); border: 1px solid var(--red);
                       text-decoration: none; }
 .vfc-chip--source:hover { background: var(--red); color: var(--paper); }
+/* Evidence links, unlike static labels, need a usable pointer target. */
+a.vfc-chip--source {
+  display: inline-flex; align-items: center;
+  min-height: 24px; min-width: 24px;
+  vertical-align: middle; margin-block: 3px;
+}
 
 /* ============================ STAT CARD ============================
    Anatomy, always: label → number → context → source chip → as-of date.
@@ -681,6 +687,8 @@
 .vfc-claim__meta        { border-top: 1px solid var(--rule); padding-top: var(--sp-2); }
 .vfc-claim__src         { font-family: var(--font-mono); font-size:var(--fs-micro); line-height: 1.5;
                           display: block; }
+/* Source rows are separate links, not inline prose. */
+a.vfc-claim__src { min-height: 24px; padding-block: 3px; }
 .vfc-claim__note        { font-family: var(--font-mono); font-size:var(--fs-micro); line-height: 1.5;
                           color: var(--ink-soft); margin: var(--sp-2) 0 0; }
 .vfc-claim__id          { font-family: var(--font-mono); font-size:var(--fs-micro); color: var(--ink-mute); }

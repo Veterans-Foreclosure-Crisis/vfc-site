@@ -1557,6 +1557,14 @@
 .vfc-v2.vfc-fam-record [data-vfc-chronology] {
   border-top: var(--border-strong) solid var(--ink-charcoal);
 }
+/* Chronology citations share rows without overlapping adjacent links. */
+[data-vfc-chronology] .vfc-node .vfc-micro:has(> a.vfc-chip--source) {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+}
+[data-vfc-chronology] .vfc-node .vfc-micro:has(> a.vfc-chip--source) > a {
+  min-height: 24px; min-width: 24px; max-width: 100%;
+  margin: 0; overflow-wrap: anywhere;
+}
 .vfc-v2.vfc-fam-record .vfc-node {
   grid-template-columns: 132px minmax(0, 1fr);
   gap: var(--space-2) var(--space-6);
@@ -2474,17 +2482,17 @@
     border-bottom: var(--border-thin) solid var(--rule);
   }
   .vfc-v2.vfc-fam-record .vfc-tablewrap > table {
-    table-layout: auto;
-    width: max-content;
+    table-layout: var(--vfc-register-layout, auto);
+    width: var(--vfc-register-width, max-content);
     min-width: 100%;
   }
 
   .vfc-v2.vfc-fam-record .vfc-tablewrap > table th,
   .vfc-v2.vfc-fam-record .vfc-tablewrap > table td {
-    overflow-wrap: normal;
+    overflow-wrap: var(--vfc-register-word-wrap, normal);
     word-break: normal;
     hyphens: none;
-    min-width: 8.5rem;
+    min-width: var(--vfc-register-cell-min, 8.5rem);
     padding: var(--space-2) var(--space-3);
   }
   /* The caption stays with the table and does not scroll out of reach. */
@@ -2551,6 +2559,15 @@
    order are untouched. The three registers themselves use the accessible
    .vfc-tablewrap scroll region, wrapped in sources/methods.astro. */
 @media (max-width: 768px) {
+  /* Explicit column tracks for the three Methods registers. */
+  .vfc-methods-page .vfc-register-col-6 { width: 6rem; }
+  .vfc-methods-page .vfc-register-col-7 { width: 7rem; }
+  .vfc-methods-page .vfc-register-col-8 { width: 8rem; }
+  .vfc-methods-page .vfc-register-col-12 { width: 12rem; }
+  .vfc-methods-page .vfc-register-col-14 { width: 14rem; }
+  .vfc-methods-page .vfc-register-col-17 { width: 17rem; }
+  .vfc-methods-page .vfc-register-col-20 { width: 20rem; }
+  .vfc-methods-page .vfc-register-col-24 { width: 24rem; }
   .vfc-v2.vfc-fam-record .vfc-chip-row-ruled-338 { min-width: 0; }
   .vfc-v2.vfc-fam-record .vfc-m-045 { grid-template-columns: minmax(0, 1fr); }
   .vfc-v2.vfc-fam-record .vfc-m-045 > * { min-width: 0; }
