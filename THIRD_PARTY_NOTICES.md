@@ -151,3 +151,37 @@ repository.
 
 Questions about a specific asset or reuse basis:
 veteransforeclosurecrisis@gmail.com
+
+## AstroWind template code
+
+Upstream AstroWind (onWidget), base commit 14e1a69, MIT license. The upstream license is retained in vendor/AstroWind-LICENSE.txt and reproduced below. VFC research and authored content retain their existing licensing. New editorial imagery is credited below; the existing VFC font licenses remain in this file.
+
+MIT License
+
+Copyright (c) 2023 onWidget
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+## Editorial image notices — December 13, 2026
+
+- public/editorial-images/neighborhood-sterling.webp: Ser Amantio di Nicolao, Houses in Sterling Park (June 27, 2023), CC0 1.0. Source: https://commons.wikimedia.org/wiki/File:Houses_in_Sterling_Park.jpg . Resized/converted for the website; illustrative only, not a documented foreclosure case.
+- public/editorial-images/capitol-aoc-dusk.webp: Architect of the Capitol, East Front of the U.S. Capitol (December 8, 2011), U.S. government work/public domain in the United States. Source: https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_East_Front_of_the_U.S._Capitol.jpg . Resized/converted for editorial use, no government endorsement implied. Credit Architect of the Capitol.
+
+The notices record the rights stated on the linked source pages, checked December 13, 2026; the local derivative-to-original image receipt remains a separate provenance check.
