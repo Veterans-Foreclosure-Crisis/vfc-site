@@ -33,8 +33,8 @@
       "schema": "schemas/sources.schema.json",
       "title": "Source register",
       "description": "Every citation on the site.",
-      "bytes": 288795,
-      "hash": "sha256:126dfa61943fbe94873fc97d95904ac60154cba9b292d9788b03a2fc56731d21"
+      "bytes": 290428,
+      "hash": "sha256:5bbe30c8a2d64c2abbe442d17efbf03df14c4dcde9f7f7690230f6428faa7de3"
     },
     {
       "name": "claims",
@@ -85,8 +85,8 @@
       "schema": "schemas/news.schema.json",
       "title": "The dated record",
       "description": "Hearings, letters, program events and press items with external sources.",
-      "bytes": 25310,
-      "hash": "sha256:421e62a8c408218399190d4c7bdef490c0c20198c95507d2ceda91a6992d2c88"
+      "bytes": 26486,
+      "hash": "sha256:f7d54b02bb984abdf8e507f03b2fb1bcaa410cedfa4e2d7f6189881a14016029"
     },
     {
       "name": "glossary",
