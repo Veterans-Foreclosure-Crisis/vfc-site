@@ -33,8 +33,8 @@
       "schema": "schemas/sources.schema.json",
       "title": "Source register",
       "description": "Every citation on the site.",
-      "bytes": 290428,
-      "hash": "sha256:5bbe30c8a2d64c2abbe442d17efbf03df14c4dcde9f7f7690230f6428faa7de3"
+      "bytes": 295721,
+      "hash": "sha256:0cc51e31ef3caf0b4e4ea3e35c6b420613b52007fb2b0dd7167d3d9dfa773c99"
     },
     {
       "name": "claims",
