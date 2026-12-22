@@ -25,6 +25,10 @@
     const h1 = main.querySelector('h1');
     if (!h1) return null;
 
+    // Native Help: preserve urgent orientation before family navigation.
+    const nativeIntro = h1.closest('[data-vfc-native-intro]');
+    if (nativeIntro && main.contains(nativeIntro)) return nativeIntro;
+
     const section = h1.closest('.vfc-section');
     if (section && main.contains(section)) {
       /* On pages such as Current Status and First 72 Hours, the H1 and urgent
