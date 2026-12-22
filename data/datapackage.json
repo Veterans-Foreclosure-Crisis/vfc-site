@@ -33,8 +33,8 @@
       "schema": "schemas/sources.schema.json",
       "title": "Source register",
       "description": "Every citation on the site.",
-      "bytes": 295721,
-      "hash": "sha256:0cc51e31ef3caf0b4e4ea3e35c6b420613b52007fb2b0dd7167d3d9dfa773c99"
+      "bytes": 300313,
+      "hash": "sha256:c2e14a4e1d68b7db846196eaa7358c2c4c3c10dc34277ffe9426785515964c9a"
     },
     {
       "name": "claims",
@@ -59,8 +59,8 @@
       "schema": "schemas/timeline.schema.json",
       "title": "Chronology",
       "description": "The dated spine. The Record owns it; other pages render filtered views.",
-      "bytes": 30721,
-      "hash": "sha256:3c4aaf4a94f37e22f0fb977048bf2db4f34bef02c0cfd5fc14317afba5c5300b"
+      "bytes": 32073,
+      "hash": "sha256:9e9ee52d6f6753231f34c3a85d1b3b9cf128ecb2a419753c4faf89517e999003"
     },
     {
       "name": "rebuttals",
