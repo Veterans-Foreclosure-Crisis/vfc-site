@@ -55,6 +55,14 @@ Licensed under the SIL Open Font License, Version 1.1.
 
 Upstream: https://github.com/productiontype/Newsreader
 
+### Inter — historical cached asset only
+
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter).
+The previously distributed Latin variable font (Fontsource Inter 5.3.2) is
+retained only for historical cached site releases, not loaded by current pages.
+Exact upstream package notice: `public/fonts/Inter-5.3.2-LICENSE.txt`.
+Licensed under the SIL Open Font License, Version 1.1.
+
 ## SIL Open Font License 1.1
 
 -----------------------------------------------------------
