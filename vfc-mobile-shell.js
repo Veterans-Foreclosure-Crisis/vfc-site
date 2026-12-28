@@ -1,3 +1,46 @@
+/* Site primary navigation: one native disclosure, progressively enhanced.
+ * With JavaScript off, the server-rendered navigation remains visible.
+ * Search and urgent help are separate permanent links. */
+(() => {
+  'use strict';
+  const button = document.querySelector('.vfc-primary-menu');
+  const primary = document.getElementById('vfc-primary-nav');
+  if (!button || !primary) return;
+  const mobile = window.matchMedia('(max-width: 768px)');
+
+  function setExpanded(expanded) {
+    button.setAttribute('aria-expanded', String(expanded));
+    primary.hidden = mobile.matches && !expanded;
+  }
+
+  function sync() {
+    if (mobile.matches) {
+      button.hidden = false;
+      // Keep a focused navigation destination reachable when resizing.
+      setExpanded(primary.contains(document.activeElement));
+    } else {
+      primary.hidden = false;
+      if (document.activeElement === button) primary.querySelector('a')?.focus();
+      button.hidden = true;
+      button.setAttribute('aria-expanded', 'false');
+    }
+  }
+
+  button.addEventListener('click', () => setExpanded(button.getAttribute('aria-expanded') !== 'true'));
+  function escape(event) {
+    if (event.key === 'Escape' && mobile.matches && button.getAttribute('aria-expanded') === 'true') {
+      event.preventDefault();
+      setExpanded(false);
+      button.focus();
+    }
+  }
+  button.addEventListener('keydown', escape);
+  primary.addEventListener('keydown', escape);
+  sync();
+  if (typeof mobile.addEventListener === 'function') mobile.addEventListener('change', sync);
+  else if (typeof mobile.addListener === 'function') mobile.addListener(sync);
+})();
+
 /* VFC Wave 2 mobile visible shell — issue #49.
  *
  * Progressive enhancement only:
