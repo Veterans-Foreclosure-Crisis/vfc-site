@@ -33,8 +33,8 @@
       "schema": "schemas/sources.schema.json",
       "title": "Source register",
       "description": "Every citation on the site.",
-      "bytes": 313924,
-      "hash": "sha256:72756a19fe86cec34fe9b4d52e305eab9e4ce9e19c7dc857a74a88b44ec1c985"
+      "bytes": 359782,
+      "hash": "sha256:33e44f3a601bb95fb869a69af3f0459f52c451f01b6b6fb3072cabd7938127fd"
     },
     {
       "name": "claims",
@@ -46,8 +46,8 @@
       "schema": "schemas/claims.schema.json",
       "title": "Claims register",
       "description": "Every factual claim on the site, what it rests on, and what it does not prove.",
-      "bytes": 49128,
-      "hash": "sha256:369a6f340ac14f4d24b8904f30e2cd16ef5fa14c66015d3144dbaee3a7f5b30c"
+      "bytes": 60941,
+      "hash": "sha256:cd26a6331871cf5c7016f2cd0d3622612dfecb5427d29b14eff1d71237a88425"
     },
     {
       "name": "timeline",
@@ -59,8 +59,8 @@
       "schema": "schemas/timeline.schema.json",
       "title": "Chronology",
       "description": "The dated spine. The Record owns it; other pages render filtered views.",
-      "bytes": 32073,
-      "hash": "sha256:9e9ee52d6f6753231f34c3a85d1b3b9cf128ecb2a419753c4faf89517e999003"
+      "bytes": 32194,
+      "hash": "sha256:1778cdb9049203c0749c101ea6487bc477544826620e1bee4e06cf30058a701e"
     },
     {
       "name": "rebuttals",
@@ -85,8 +85,8 @@
       "schema": "schemas/news.schema.json",
       "title": "The dated record",
       "description": "Hearings, letters, program events and press items with external sources.",
-      "bytes": 27110,
-      "hash": "sha256:f730c809b02f34c363ef4d96b6a0a2d3a56c4fc1e54a0d84aa2ec29e1c6611f7"
+      "bytes": 30693,
+      "hash": "sha256:8c47fd66d673e940caddc5ad63aa248f0805599331edcc54febf66344f19ae1f"
     },
     {
       "name": "glossary",
@@ -111,8 +111,8 @@
       "schema": "schemas/servicers.schema.json",
       "title": "Servicer register",
       "description": "Canonical servicer entities referenced by the public servicer tracker.",
-      "bytes": 715,
-      "hash": "sha256:f211b36575b1a28084b7bb4d6810b663d5437a8d5b53cbe1a45f3c9f2a55503c"
+      "bytes": 913,
+      "hash": "sha256:c59125e469c28a7a05d09a46531ae07dd1ba820a5787ea245ffa5b1fc0bba8f9"
     },
     {
       "name": "servicer_evidence",
@@ -124,8 +124,8 @@
       "schema": "schemas/servicer_evidence.schema.json",
       "title": "Servicer evidence register",
       "description": "Dated evidence-state assertions for servicer implementation, borrower access, servicing role, and official help.",
-      "bytes": 3285,
-      "hash": "sha256:6c7873ea33ddfa704452414142081e3c6d5b9932252f3e6645e3b326635b8c8a"
+      "bytes": 3848,
+      "hash": "sha256:d3f46519b1ddc06fb1b388ebb06e5fe4f70fa950d05fd3a4a5e1f90c3a210657"
     }
   ]
 }
