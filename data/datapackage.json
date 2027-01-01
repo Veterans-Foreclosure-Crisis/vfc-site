@@ -72,8 +72,8 @@
       "schema": "schemas/rebuttals.schema.json",
       "title": "Rebuttal index",
       "description": "What you may have heard, and what the record says.",
-      "bytes": 34938,
-      "hash": "sha256:2584a9a54a5a137c34b9bcaaae05efe28986a6c0eeda5edd6736f64edaa6e34b"
+      "bytes": 34855,
+      "hash": "sha256:a3b926e8f4ebef0a71e31717051eefaddb11c14255c5f9a323d7400b34355be9"
     },
     {
       "name": "news",
@@ -111,8 +111,8 @@
       "schema": "schemas/servicers.schema.json",
       "title": "Servicer register",
       "description": "Canonical servicer entities referenced by the public servicer tracker.",
-      "bytes": 913,
-      "hash": "sha256:c59125e469c28a7a05d09a46531ae07dd1ba820a5787ea245ffa5b1fc0bba8f9"
+      "bytes": 793,
+      "hash": "sha256:8156bc3d26382db9b14c9c654be5bf7e2c99ca45b0dc6b9b9efa7aec2b2e0aec"
     },
     {
       "name": "servicer_evidence",
